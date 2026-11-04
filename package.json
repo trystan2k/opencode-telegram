@@ -1,0 +1,37 @@
+{
+  "name": "opencode-telegram",
+  "version": "0.1.0",
+  "description": "Telegram bridge for OpenCode: answer questions, approve permissions, get notified when a session stops, and chat with the session from your phone.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Trystan2k",
+    "url": "https://github.com/trystan2k"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "telegram",
+    "notifications",
+    "remote"
+  ],
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@opencode/client": "^2.2.5",
+    "@opencode/plugin": "^2.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
